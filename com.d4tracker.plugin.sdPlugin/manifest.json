@@ -1,0 +1,37 @@
+{
+  "Name": "Diablo 4 Tracker",
+  "Version": "1.0.0",
+  "Author": "D4 Community",
+  "Description": "Timery bossów świata i przypływów Diablo 4",
+  "Category": "Gaming",
+  "CategoryIcon": "imgs/category_icon",
+  "CodePath": "bin/launcher.bat",
+  "Icon": "imgs/plugin_icon",
+  "URL": "",
+  "SDKVersion": 2,
+  "Software": { "MinimumVersion": "6.0" },
+  "OS": [
+    { "Platform": "windows", "MinimumVersion": "10" },
+    { "Platform": "mac", "MinimumVersion": "10.15" }
+  ],
+  "Actions": [
+    {
+      "Name": "Boss Świata",
+      "UUID": "com.d4tracker.plugin.worldboss",
+      "Icon": "imgs/actions/boss/icon",
+      "Tooltip": "Timer kolejnego bossa świata",
+      "SupportedInMultiActions": false,
+      "States": [{ "Image": "imgs/actions/boss/icon" }],
+      "PropertyInspectorPath": "ui/boss-pi.html"
+    },
+    {
+      "Name": "Przypływ (Helltide)",
+      "UUID": "com.d4tracker.plugin.helltide",
+      "Icon": "imgs/actions/helltide/icon",
+      "Tooltip": "Timer aktywnych przypływów",
+      "SupportedInMultiActions": false,
+      "States": [{ "Image": "imgs/actions/helltide/icon" }],
+      "PropertyInspectorPath": "ui/helltide-pi.html"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+2026-05-02T10:35:40.905Z ERROR Process encountered uncaught exception 
+Error: Failed to read manifest.json as the file does not exist.
+    at Lazy.<anonymous> (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:15808:11)
+    at get value (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:4327:39)
+    at getManifest (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:15836:19)
+    at Lazy.<anonymous> (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:16712:32)
+    at get value (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:4327:39)
+    at ActionService.registerAction (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:16892:19)
+    at Object.<anonymous> (D:\dev\d4-streamdeck\com.d4tracker.plugin.sdPlugin\bin\plugin.js:17582:24)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
